@@ -4,10 +4,11 @@
 
 ## 📌 About Me
 - 🎓 Final-year B.Tech student in **Information Science & Engineering** at **BMS Institute of Technology**, Bengaluru *(2023–2027 · CGPA: 8.9)*.
-- ⚙️ **Backend & Data Engineering:** Building fault-tolerant asynchronous APIs and streaming pipelines with **Python, Django, DRF, Celery, Kafka, Spark, Airflow, dbt, PostgreSQL, Redis, Snowflake, and Docker**.
-- 📊 **Data Analytics & BI:** Turning raw datasets (up to **11.8M+ records**) into actionable insights through **SQL, Statistical/A/B Testing, Power BI (DAX), and Excel**.
-- 🧩 **Problem Solving:** Solved **600+ DSA problems** across platforms (tracked on [Codolio](https://codolio.com/profile/Neeladri42)) and earned a **5-Star SQL Gold Badge** & **SQL (Advanced)** certification on [HackerRank](https://www.hackerrank.com/profile/singha_rohan007).
-- 🚀 Seeking entry-level **Software Development**, **Data Engineering**, or **Data Analytics** opportunities.
+- ⚙️ **Backend & Infrastructure:** Building fault-tolerant, idempotent APIs and distributed systems with **Python, FastAPI, Django, DRF, Celery, Redis Queue, PostgreSQL, MySQL, Docker, CI/CD (508+ pytest tests), Terraform, and Ansible**.
+- 🤖 **AI/ML & RAG Systems:** Developing real-time anomaly detection (**Scikit-learn / Isolation Forest**) and LLM workflows (**LangChain, LangGraph, RAG, ChromaDB, Google Gemini API, Streamlit**).
+- 🌊 **Data Engineering & Analytics:** Designing **Kafka, Spark, Airflow, dbt, and Snowflake** pipelines alongside **SQL, Statistical/A/B Testing, Power BI (DAX), and Excel** analytics (up to **11.8M+ records**).
+- 🧩 **Problem Solving:** Solved **600+ DSA problems** across platforms (tracked on [Codolio](https://codolio.com/profile/Neeladri42)) and earned a **5-Star SQL Gold Badge**, **SQL (Advanced)**, and **REST API** certifications on [HackerRank](https://www.hackerrank.com/profile/singha_rohan007).
+- 🚀 Seeking entry-level **Software Development**, **Backend / AI Engineering**, **Data Engineering**, or **Data Analytics** opportunities.
 
 ## 📊 GitHub Stats & Trophies
 <p align="center">
@@ -29,20 +30,35 @@
 ## 🛠️ Languages & Tools
 <p align="center"><sub>💡 <em>Click any skill badge to jump directly to its project workspace below.</em></sub></p>
 
-> ### Languages
+> ### Languages & Frontend
 <p align="center">
   <a href="#backend-dev"><img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" /></a>
   <a href="#data-analytics"><img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white" alt="SQL" /></a>
   <a href="#coding-profiles"><img src="https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white" alt="C++" /></a>
+  <a href="#ai-integration"><img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" /></a>
+  <a href="#ai-integration"><img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black" alt="React" /></a>
+  <a href="#ai-integration"><img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" alt="Streamlit" /></a>
 </p>
 
-> ### Backend, APIs & AI
+> ### Backend & APIs
 <p align="center">
+  <a href="#backend-dev"><img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" /></a>
   <a href="#backend-dev"><img src="https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white" alt="Django" /></a>
   <a href="#backend-dev"><img src="https://img.shields.io/badge/Django_REST-ff1709?style=flat-square&logo=django&logoColor=white" alt="Django REST Framework" /></a>
+  <a href="#backend-dev"><img src="https://img.shields.io/badge/SQLAlchemy-D71F00?style=flat-square&logo=sqlalchemy&logoColor=white" alt="SQLAlchemy" /></a>
   <a href="#backend-dev"><img src="https://img.shields.io/badge/Celery-37814A?style=flat-square&logo=celery&logoColor=white" alt="Celery" /></a>
+  <a href="#backend-dev"><img src="https://img.shields.io/badge/Redis_Queue_(RQ)-DC382D?style=flat-square&logo=redis&logoColor=white" alt="Redis Queue (RQ)" /></a>
   <a href="#backend-dev"><img src="https://img.shields.io/badge/JWT_&_TOTP_2FA-000000?style=flat-square&logo=jsonwebtokens&logoColor=white" alt="JWT & TOTP 2FA" /></a>
+  <a href="#ai-integration"><img src="https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black" alt="Firebase" /></a>
+</p>
+
+> ### AI / ML, RAG & LLM Engineering
+<p align="center">
+  <a href="#ai-integration"><img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white" alt="LangChain" /></a>
+  <a href="#ai-integration"><img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square&logo=langchain&logoColor=white" alt="LangGraph" /></a>
   <a href="#ai-integration"><img src="https://img.shields.io/badge/Google_Gemini_API-8E75B2?style=flat-square&logo=googlegemini&logoColor=white" alt="Google Gemini API" /></a>
+  <a href="#ai-integration"><img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" alt="scikit-learn" /></a>
+  <a href="#databases"><img src="https://img.shields.io/badge/ChromaDB_(Vector_Store)-FF6F00?style=flat-square" alt="ChromaDB" /></a>
 </p>
 
 > ### Data Engineering & Analytics
@@ -54,7 +70,6 @@
   <a href="#data-analytics"><img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" alt="Pandas" /></a>
   <a href="#data-analytics"><img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" alt="NumPy" /></a>
   <a href="#data-analytics"><img src="https://img.shields.io/badge/SciPy_&_statsmodels-8CAAE6?style=flat-square&logo=scipy&logoColor=white" alt="SciPy & statsmodels" /></a>
-  <a href="#data-analytics"><img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" alt="scikit-learn" /></a>
 </p>
 
 > ### Databases, Warehouses & BI
@@ -67,9 +82,12 @@
   <a href="#data-analytics"><img src="https://img.shields.io/badge/Microsoft_Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white" alt="Microsoft Excel" /></a>
 </p>
 
-> ### DevOps, Testing & Tools
+> ### DevOps, IaC, Testing & Tools
 <p align="center">
   <a href="#devops-docker"><img src="https://img.shields.io/badge/Docker_&_Compose-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker & Docker Compose" /></a>
+  <a href="#devops-docker"><img src="https://img.shields.io/badge/CI%2FCD-2088FF?style=flat-square&logo=githubactions&logoColor=white" alt="CI/CD" /></a>
+  <a href="#devops-docker"><img src="https://img.shields.io/badge/Terraform-7B42BC?style=flat-square&logo=terraform&logoColor=white" alt="Terraform" /></a>
+  <a href="#devops-docker"><img src="https://img.shields.io/badge/Ansible-EE0000?style=flat-square&logo=ansible&logoColor=white" alt="Ansible" /></a>
   <a href="#devops-docker"><img src="https://img.shields.io/badge/pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white" alt="pytest" /></a>
   <a href="#projects-workspace"><img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git" /></a>
   <a href="#projects-workspace"><img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" /></a>
@@ -85,7 +103,13 @@ All my technical projects, grouped by skill track. Click any category below to e
 
 <a id="backend-dev"></a>
 <details open>
-  <summary><strong>💻 Backend Development &nbsp;·&nbsp; Python · Django REST Framework · Celery · Redis · PostgreSQL</strong></summary>
+  <summary><strong>💻 Backend Development &nbsp;·&nbsp; FastAPI · Django REST · Celery · Redis · PostgreSQL · SQLAlchemy</strong></summary>
+
+  <h3><a href="https://github.com/singha-rohan07/fraudshield-real-time-fraud-detection">FraudShield – Real-Time Intelligent Fraud Detection System</a></h3>
+  <p><code>Python</code> · <code>FastAPI</code> · <code>Scikit-learn</code> · <code>SQLAlchemy</code> · <code>PostgreSQL</code> · <code>Redis</code> · <code>Streamlit</code> · <code>Docker</code></p>
+  <p>Built a real-time <strong>FastAPI</strong> scoring microservice combining an <strong>Isolation Forest</strong> anomaly detection model with <strong>Redis sliding-window velocity checks</strong> to return <em>approve, review, or block</em> decisions with human-readable reason codes. Implemented idempotent request handling via Redis + PostgreSQL constraints, a Streamlit inspection dashboard, <code>pytest</code> coverage, and Docker Compose orchestration.</p>
+
+  <hr />
 
   <h3><a href="https://github.com/Neeladri-24/RelayForge">RelayForge – Reliable Webhook Delivery Platform</a></h3>
   <p><code>Python</code> · <code>Django REST Framework</code> · <code>Celery</code> · <code>PostgreSQL</code> · <code>Redis</code> · <code>Docker</code> · <code>pytest</code></p>
@@ -96,6 +120,31 @@ All my technical projects, grouped by skill track. Click any category below to e
   <h3><a href="https://github.com/singha-rohan07/statement-ai">Statement AI – Financial Statement Processing API</a></h3>
   <p><code>Python</code> · <code>Django REST Framework</code> · <code>Celery</code> · <code>PostgreSQL</code> · <code>Redis</code> · <code>Google Gemini</code></p>
   <p>Asynchronous PDF bank statement processing API with <strong>JWT authentication</strong>, optional <strong>TOTP 2FA</strong>, rate limiting, per-user isolation, exponential backoff retries, data retention/export, and <strong>Google Gemini</strong> transaction extraction.</p>
+
+  <p align="right"><a href="#skills">↑ Back to Skills</a></p>
+</details>
+
+<br />
+
+<a id="ai-integration"></a>
+<details>
+  <summary><strong>🤖 AI / ML, RAG & LLM Systems &nbsp;·&nbsp; LangChain · LangGraph · ChromaDB · Gemini · Scikit-learn · React</strong></summary>
+
+  <h3><a href="https://github.com/singha-rohan07/resolveiq-ai-ticket-resolution-system">ResolveIQ – AI-Powered Ticket Resolution System</a></h3>
+  <p><code>Python</code> · <code>FastAPI</code> · <code>React</code> · <code>TypeScript</code> · <code>LangGraph</code> · <code>ChromaDB</code> · <code>MySQL</code> · <code>Redis Queue</code> · <code>Firebase</code> · <code>Terraform</code> · <code>Ansible</code></p>
+  <p>Built an async <strong>FastAPI + React/TypeScript</strong> platform that clusters support tickets via LLM intent matching into a 3-level (<code>L1/L2/L3</code>) taxonomy. Automated knowledge-base article generation using <strong>LangGraph</strong> workflows with an approval loop, added <strong>RAG</strong> over company docs via <strong>ChromaDB</strong>, processed CSV/API ingestion with <strong>Redis Queue (RQ)</strong> &amp; async SQLAlchemy/MySQL, and configured a <strong>6-stage CI pipeline (508+ pytest tests, 71% coverage)</strong> with Docker, Terraform, and Ansible.</p>
+
+  <hr />
+
+  <h3><a href="https://github.com/singha-rohan07/fraudshield-real-time-fraud-detection">FraudShield – Isolation Forest Anomaly Detection &amp; Streamlit UI</a></h3>
+  <p><code>Scikit-learn</code> · <code>Isolation Forest</code> · <code>FastAPI</code> · <code>Streamlit</code> · <code>Redis</code></p>
+  <p>Trained an <strong>Isolation Forest</strong> model on normal transaction patterns and blended its anomaly score with Redis velocity signals into a unified risk decision, paired with a live <strong>Streamlit</strong> dashboard for transaction submission and monitoring.</p>
+
+  <hr />
+
+  <h3><a href="https://github.com/singha-rohan07/statement-ai">Statement AI – AI-Powered Financial Statement Processing API</a></h3>
+  <p><code>Google Gemini API</code> · <code>Django REST Framework</code> · <code>Celery</code> · <code>PostgreSQL</code></p>
+  <p>Extracts and categorizes unstructured PDF bank statement transactions via <strong>Google Gemini</strong> in asynchronous Celery workers, persisting structured records per user behind authenticated endpoints.</p>
 
   <p align="right"><a href="#skills">↑ Back to Skills</a></p>
 </details>
@@ -134,24 +183,13 @@ All my technical projects, grouped by skill track. Click any category below to e
 
 <br />
 
-<a id="ai-integration"></a>
-<details>
-  <summary><strong>🤖 AI Integration &nbsp;·&nbsp; Google Gemini API · Structured Extraction</strong></summary>
-
-  <h3><a href="https://github.com/singha-rohan07/statement-ai">Statement AI – AI-Powered Financial Statement Processing API</a></h3>
-  <p><code>Google Gemini API</code> · <code>Django REST Framework</code> · <code>Celery</code> · <code>PostgreSQL</code></p>
-  <p>Extracts and categorizes unstructured PDF bank statement transactions via Google Gemini in asynchronous Celery workers, persisting structured records per user behind authenticated endpoints.</p>
-
-  <p align="right"><a href="#skills">↑ Back to Skills</a></p>
-</details>
-
-<br />
-
 <a id="databases"></a>
 <details>
-  <summary><strong>🗄️ Databases & Warehousing &nbsp;·&nbsp; PostgreSQL · MySQL · Redis · Snowflake</strong></summary>
+  <summary><strong>🗄️ Databases, Vector Stores & Warehousing &nbsp;·&nbsp; PostgreSQL · MySQL · Redis · ChromaDB · Snowflake</strong></summary>
 
   <ul>
+    <li><a href="https://github.com/singha-rohan07/fraudshield-real-time-fraud-detection"><strong>FraudShield</strong></a> — PostgreSQL (SQLAlchemy + idempotency constraints) &amp; Redis sliding-window velocity checks</li>
+    <li><a href="https://github.com/singha-rohan07/resolveiq-ai-ticket-resolution-system"><strong>ResolveIQ</strong></a> — MySQL (async SQLAlchemy), <strong>ChromaDB</strong> vector search for RAG &amp; Redis Queue (RQ) workers</li>
     <li><a href="https://github.com/Neeladri-24/RelayForge"><strong>RelayForge</strong></a> — PostgreSQL Transactional Outbox (<code>SELECT FOR UPDATE SKIP LOCKED</code>) &amp; Redis task broker/leases</li>
     <li><a href="https://github.com/singha-rohan07/statement-ai"><strong>Statement AI</strong></a> — PostgreSQL structured financial store &amp; Redis asynchronous queue</li>
     <li><a href="https://github.com/singha-rohan07/ecommerce-real-time-data-engineering-pipeline"><strong>Real-Time E-commerce Data Platform</strong></a> — PostgreSQL serving upserts &amp; Snowflake transactional refreshes</li>
@@ -165,9 +203,11 @@ All my technical projects, grouped by skill track. Click any category below to e
 
 <a id="devops-docker"></a>
 <details>
-  <summary><strong>🐳 DevOps, Testing & Containers &nbsp;·&nbsp; Docker · Docker Compose · pytest</strong></summary>
+  <summary><strong>🐳 DevOps, CI/CD, IaC & Testing &nbsp;·&nbsp; Docker · Terraform · Ansible · CI/CD · pytest</strong></summary>
 
   <ul>
+    <li><a href="https://github.com/singha-rohan07/resolveiq-ai-ticket-resolution-system"><strong>ResolveIQ</strong></a> — 6-stage CI pipeline (lint, unit, smoke, integration, regression, E2E) with <strong>508+ pytest tests (71% coverage)</strong>, Docker Compose, <strong>Terraform</strong> &amp; <strong>Ansible</strong></li>
+    <li><a href="https://github.com/singha-rohan07/fraudshield-real-time-fraud-detection"><strong>FraudShield</strong></a> — Containerized FastAPI, Streamlit, PostgreSQL &amp; Redis with Docker Compose + <code>pytest</code> suite</li>
     <li><a href="https://github.com/Neeladri-24/RelayForge"><strong>RelayForge</strong></a> — Containerized with Docker Compose; <code>pytest</code> suite for signing, backoff, circuit breaker, outbox &amp; DLQ</li>
     <li><a href="https://github.com/singha-rohan07/statement-ai"><strong>Statement AI</strong></a> — Multi-service Docker Compose stack (Web API, Celery worker, PostgreSQL, Redis, migrations &amp; cleanup cron)</li>
     <li><a href="https://github.com/singha-rohan07/ecommerce-real-time-data-engineering-pipeline"><strong>Real-Time E-commerce Data Platform</strong></a> — Orchestrated Kafka, Spark, Airflow, and PostgreSQL services on Docker Compose</li>
@@ -274,9 +314,3 @@ All my technical projects, grouped by skill track. Click any category below to e
   <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/heatmap?username=singha-rohan07&theme=github-dark&mode=dark" />
   <img alt="github-snake" src="https://www.gitskins.com/api/section/heatmap?username=singha-rohan07&theme=github-dark&mode=dark" />
 </picture>
-
-<div align="center">
-  <!---->
-</div>
-
-
