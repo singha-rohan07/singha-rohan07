@@ -279,4 +279,4 @@ All my technical projects, grouped by skill track. Click any category below to e
   <!---->
 </div>
 
-<p align="center"><sub>singha-rohan07 · <a href="https://www.gitskins.com/readme-generator?template=community-creative-dev-rt3x">creative dev</a> template by <a href="https://www.gitskins.com/creators/himanshu201031">@himanshu201031</a> · generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=singha-rohan07">GitSkins</a></sub></p>
+
